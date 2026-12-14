@@ -1,0 +1,19 @@
+# Зависимостей у проекта нет, но каталог может появиться при экспериментах
+node_modules/
+
+# Рабочая SQLite-база создаётся автоматически при запуске
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/*.db
+
+# Служебные и временные файлы
+tools/logo-zoom.png
+docs/_work/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

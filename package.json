@@ -1,0 +1,16 @@
+{
+  "name": "language-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт школы иностранных языков «Языковой портал» с онлайн-записью на бесплатный урок",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node --watch server/server.mjs",
+    "init-db": "node scripts/init-db.mjs",
+    "test": "node --test tests/validation.test.mjs tests/pricing.test.mjs tests/database.test.mjs tests/api.test.mjs"
+  }
+}

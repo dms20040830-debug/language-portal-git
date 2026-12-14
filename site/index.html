@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Языковой портал — школа иностранных языков онлайн и в Москве</title>
+  <meta name="description" content="Языковой портал — школа английского, китайского, итальянского и испанского языков. Комфортные группы 6–8 человек или индивидуальные занятия. Первый урок бесплатно.">
+  <meta name="theme-color" content="#faf7f0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Языковой портал — говорите свободно">
+  <meta property="og:description" content="Английский, китайский, итальянский и испанский языки в комфортных группах или индивидуально. Запишитесь на бесплатный урок.">
+  <meta property="og:image" content="assets/img/hero-english.jpg">
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/boot.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Языковой портал — на главную">
+        <img class="brand__mark" src="assets/img/logo-mark.png" alt="" width="146" height="98">
+        <span class="brand__text">
+          <span class="brand__name">Языковой портал</span>
+          <span class="brand__tagline">школа иностранных языков</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__box" aria-hidden="true"><span></span><span></span></span>
+        <span class="sr-only" data-nav-label>Открыть меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Основная навигация">
+        <a class="nav-link" href="index.html" aria-current="page">Главная</a>
+        <a class="nav-link" href="courses.html">Курсы</a>
+        <a class="nav-link" href="#reviews">Отзывы</a>
+        <a class="btn btn--primary btn--small nav-cta" href="booking.html">
+          <span>Записаться на бесплатный урок</span>
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__shape" aria-hidden="true"></div>
+      <div class="hero__dots" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Девиз школы</p>
+          <h1 class="hero__title" id="hero-title">
+            Говорите <span class="serif-accent">свободно</span><br>
+            — понимайте <span class="marker">мир</span>.
+          </h1>
+          <p class="hero__lead">
+            Английский, китайский, итальянский и испанский — в комфортных группах
+            или индивидуально. Онлайн из любой точки мира и в Москве.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large" href="booking.html">
+              <span>Записаться на бесплатный урок</span>
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="courses.html">Выбрать курс</a>
+          </div>
+
+          <ul class="hero__facts" aria-label="Школа в цифрах">
+            <li>
+              <strong>4</strong>
+              <span>языка<br>в каталоге</span>
+            </li>
+            <li>
+              <strong>6–8</strong>
+              <span>человек<br>в группе</span>
+            </li>
+            <li>
+              <strong>8–15</strong>
+              <span>занятий<br>в месяц</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-label="Курсы английского, китайского, итальянского и испанского языков">
+          <span class="lang-bubble lang-bubble--en" aria-hidden="true">EN</span>
+          <span class="lang-bubble lang-bubble--zh" aria-hidden="true">中</span>
+          <span class="lang-bubble lang-bubble--it" aria-hidden="true">IT</span>
+          <span class="lang-bubble lang-bubble--es" aria-hidden="true">ES</span>
+
+          <figure class="hero__photo hero__photo--main">
+            <img src="assets/img/hero-english.jpg" alt="Люди за белым столом обсуждают английский язык; в центре написано English" width="1200" height="800" fetchpriority="high">
+            <figcaption>
+              <span class="hero__photo-pill">Онлайн и в Москве</span>
+              <span class="hero__photo-caption">Английский · разговорный интенсив</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero__photo hero__photo--small">
+            <img src="assets/img/italian-tablet.jpg" alt="Планшет с надписью Parli Italiano и флагом Италии" width="1100" height="733" loading="lazy">
+            <figcaption>Итальянский · для путешествий</figcaption>
+          </figure>
+
+          <picture class="hero__abc" aria-hidden="true">
+            <source srcset="assets/img/abc.webp" type="image/webp">
+            <img src="assets/img/abc.png" alt="" width="756" height="615" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section advantages" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">Преимущества</p>
+            <h2 id="advantages-title">Почему у нас <span class="serif-accent">получается</span> говорить</h2>
+          </div>
+          <p class="section-heading__text">
+            Сильные преподаватели, комфортный формат и честные условия.
+            Без обещаний выучить язык за неделю — зато с понятным путем к цели.
+          </p>
+        </div>
+
+        <div class="advantage-grid">
+          <article class="advantage-card advantage-card--sage reveal">
+            <div class="advantage-card__top">
+              <span class="advantage-card__num">01</span>
+              <span class="advantage-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 5.5h16v10H9.5L4 19.5v-14Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <path d="M8 9.2h8M8 12.2h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Преподаватели-практики</h3>
+            <p>Курсы ведут квалифицированные педагоги, многие из которых имеют опыт работы за рубежом или являются носителями языка.</p>
+          </article>
+
+          <article class="advantage-card advantage-card--coral reveal">
+            <div class="advantage-card__top">
+              <span class="advantage-card__num">02</span>
+              <span class="advantage-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="5" width="17" height="15" rx="3" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M3.5 9.5h17M8 3.5v3M16 3.5v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  <circle cx="8.5" cy="14" r="1.2" fill="currentColor"/>
+                  <circle cx="12" cy="14" r="1.2" fill="currentColor"/>
+                  <circle cx="15.5" cy="14" r="1.2" fill="currentColor"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Удобный график и формат</h3>
+            <p>Возможность выбора удобного графика занятий в группах с комфортной наполняемостью (6–8 человек) или заниматься индивидуально.</p>
+          </article>
+
+          <article class="advantage-card advantage-card--sun reveal">
+            <div class="advantage-card__top">
+              <span class="advantage-card__num">03</span>
+              <span class="advantage-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 7.5h16v11.5H4V7.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <path d="M4 10.5h16M15 14h2.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  <path d="M7 7.5V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.5" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Без скрытых платежей</h3>
+            <p>Отсутствие скрытых платежей, гибкая система скидок. Вы заранее знаете, из чего состоит стоимость курса.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atmosphere" aria-labelledby="atmosphere-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">Атмосфера</p>
+            <h2 id="atmosphere-title">Учиться — это не только<br><span class="serif-accent">про правила</span></h2>
+          </div>
+          <p class="section-heading__text">
+            Разговорная практика, живые преподаватели и языки, которые
+            действительно пригождаются в жизни.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--wide reveal">
+            <img src="assets/img/chinese-classroom.jpg" alt="Преподаватель пишет китайские иероглифы и пиньинь на школьной доске" width="612" height="408" loading="lazy">
+            <figcaption><span>01</span> Китайский в деталях</figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card--wide reveal">
+            <img src="assets/img/spanish-woman.jpg" alt="Девушка улыбается и показывает на планшет с вопросом ¿Habla español?" width="991" height="558" loading="lazy">
+            <figcaption><span>02</span> Испанский без стеснения</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="assets/img/language-books.jpg" alt="Стопка словарей и учебников разных языков" width="538" height="540" loading="lazy">
+            <figcaption><span>03</span> Языки рядом</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="assets/img/spanish-chalkboard.jpg" alt="Доска с вопросом ¿Hablas español?, испанский флаг и книги" width="1100" height="733" loading="lazy">
+            <figcaption><span>04</span> Практика с первого урока</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="assets/img/italian-man.jpg" alt="Преподаватель с папкой на фоне цветов итальянского флага" width="1000" height="607" loading="lazy">
+            <figcaption><span>05</span> Учимся у носителей</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="assets/img/english-flags.jpg" alt="Британские флаги над раскрытой книгой и словом English" width="300" height="200" loading="lazy">
+            <figcaption><span>06</span> Английский с нуля</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-courses" aria-labelledby="home-courses-title">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">Курсы</p>
+            <h2 id="home-courses-title">Выберите <span class="serif-accent">свой</span> язык</h2>
+          </div>
+          <div class="section-heading__aside">
+            <p class="section-heading__text">От разговорного английского до китайского с нуля. У каждого курса — три тарифа и удобный график.</p>
+            <a class="text-link" href="courses.html">
+              Все курсы и калькулятор
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="course-grid">
+          <article class="home-course home-course--sun reveal">
+            <div class="home-course__media">
+              <img src="assets/img/english-illustration.jpg" alt="Рисунок с раскрытой книгой и надписью English на жёлтом фоне" width="612" height="433" loading="lazy">
+              <span class="home-course__badge">Самый популярный</span>
+            </div>
+            <div class="home-course__body">
+              <div class="home-course__meta"><span>English</span><span>от 500 ₽ / занятие</span></div>
+              <h3><a href="courses.html#english">Английский язык</a></h3>
+              <p>Интенсивный онлайн-курс, который подходит взрослым людям любого возраста, желающим говорить бегло на самом популярном языке мира.</p>
+              <a class="text-link" href="courses.html#english">
+                Подробнее о курсе
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="home-course home-course--coral reveal">
+            <div class="home-course__media">
+              <img src="assets/img/chinese-chalkboard.jpg" alt="Школьная доска с китайскими иероглифами 普通话" width="1100" height="688" loading="lazy">
+              <span class="home-course__badge">Язык будущего</span>
+            </div>
+            <div class="home-course__body">
+              <div class="home-course__meta"><span>中文</span><span>от 700 ₽ / занятие</span></div>
+              <h3><a href="courses.html#chinese">Китайский язык</a></h3>
+              <p>Интенсивный онлайн-курс, который подходит людям любого возраста, желающим свободно общаться на одном из самых перспективных языков мира.</p>
+              <a class="text-link" href="courses.html#chinese">
+                Подробнее о курсе
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="home-course home-course--sage reveal">
+            <div class="home-course__media">
+              <img src="assets/img/italian-woman.jpg" alt="Улыбающаяся девушка с итальянским флагом" width="550" height="554" loading="lazy">
+              <span class="home-course__badge">Для путешествий</span>
+            </div>
+            <div class="home-course__body">
+              <div class="home-course__meta"><span>Italiano</span><span>от 650 ₽ / занятие</span></div>
+              <h3><a href="courses.html#italian">Итальянский язык</a></h3>
+              <p>Курс для тех, кто отправляется в поездку и хочет чувствовать себя уверенно в кафе, музеях и разговорах с местными жителями.</p>
+              <a class="text-link" href="courses.html#italian">
+                Подробнее о курсе
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="home-course home-course--peach reveal">
+            <div class="home-course__media">
+              <img src="assets/img/spanish-illustration.jpg" alt="Рисунок с раскрытой книгой и надписью ESPAÑOL на жёлтом фоне" width="612" height="433" loading="lazy">
+              <span class="home-course__badge">Свободно и без акцента</span>
+            </div>
+            <div class="home-course__body">
+              <div class="home-course__meta"><span>Español</span><span>от 600 ₽ / занятие</span></div>
+              <h3><a href="courses.html#spanish">Испанский язык</a></h3>
+              <p>Интенсивный курс онлайн-обучения для тех, кто желает разговаривать на иностранном языке свободно и без акцента.</p>
+              <a class="text-link" href="courses.html#spanish">
+                Подробнее о курсе
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews__slider slider" data-slider aria-label="Отзывы учеников">
+          <div class="reviews__top">
+            <div class="section-heading section-heading--light reveal">
+              <p class="eyebrow">Отзывы</p>
+              <h2 id="reviews-title">Ученики говорят <span class="serif-accent">лучше</span> нас</h2>
+            </div>
+
+            <div class="slider__nav">
+              <span class="slider__counter" data-slider-counter aria-hidden="true">01 / 04</span>
+              <button class="slider__control slider__control--pause" type="button" data-slider-pause aria-label="Приостановить автопрокрутку" title="Пауза">
+                <svg class="slider__icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <svg class="slider__icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="m7 4.5 12 7.5-12 7.5v-15Z"/>
+                </svg>
+              </button>
+              <button class="slider__control" type="button" data-slider-prev aria-label="Предыдущий отзыв">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <button class="slider__control" type="button" data-slider-next aria-label="Следующий отзыв">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="slider__viewport">
+            <div class="slider__track" data-slider-track>
+              <article class="review" data-slide aria-roledescription="слайд" aria-label="Отзыв 1 из 4">
+                <div class="review__card review__card--coral" data-watermark="Español">
+                  <div class="review__top">
+                    <div class="review__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </div>
+                    <svg class="review__quote" width="46" height="38" viewBox="0 0 46 38" fill="none" aria-hidden="true">
+                      <path d="M0 38V22.8C0 9.6 6.4 2 19.2 0l2.1 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H20V38H0Zm26 0V22.8C26 9.6 32.4 2 45.2 0l.8 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H46V38H26Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <blockquote><p>Занималась испанским с нуля. Через три месяца уже заказала кофе и поговорила с продавцом в Мадриде — без паники и переводчика.</p></blockquote>
+                  <footer class="review__footer">
+                    <span class="review__avatar">МК</span>
+                    <span class="review__author"><strong>Мария К.</strong><span>Испанский язык</span></span>
+                  </footer>
+                </div>
+              </article>
+
+              <article class="review" data-slide aria-roledescription="слайд" aria-label="Отзыв 2 из 4" aria-hidden="true">
+                <div class="review__card review__card--sage" data-watermark="中文">
+                  <div class="review__top">
+                    <div class="review__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </div>
+                    <svg class="review__quote" width="46" height="38" viewBox="0 0 46 38" fill="none" aria-hidden="true">
+                      <path d="M0 38V22.8C0 9.6 6.4 2 19.2 0l2.1 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H20V38H0Zm26 0V22.8C26 9.6 32.4 2 45.2 0l.8 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H46V38H26Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <blockquote><p>Китайский всегда казался чем-то невозможным. В группе из шести человек успеваю спросить всё, что нужно, а преподаватель объясняет тоны так, что наконец-то получается.</p></blockquote>
+                  <footer class="review__footer">
+                    <span class="review__avatar">АР</span>
+                    <span class="review__author"><strong>Алексей Р.</strong><span>Китайский язык</span></span>
+                  </footer>
+                </div>
+              </article>
+
+              <article class="review" data-slide aria-roledescription="слайд" aria-label="Отзыв 3 из 4" aria-hidden="true">
+                <div class="review__card review__card--sun" data-watermark="Italiano">
+                  <div class="review__top">
+                    <div class="review__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </div>
+                    <svg class="review__quote" width="46" height="38" viewBox="0 0 46 38" fill="none" aria-hidden="true">
+                      <path d="M0 38V22.8C0 9.6 6.4 2 19.2 0l2.1 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H20V38H0Zm26 0V22.8C26 9.6 32.4 2 45.2 0l.8 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H46V38H26Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <blockquote><p>Итальянский брал для поездки. Понравилось, что можно перенести урок, если сорвался рабочий день: комфортный тариф реально работает.</p></blockquote>
+                  <footer class="review__footer">
+                    <span class="review__avatar">ДС</span>
+                    <span class="review__author"><strong>Дмитрий С.</strong><span>Итальянский язык</span></span>
+                  </footer>
+                </div>
+              </article>
+
+              <article class="review" data-slide aria-roledescription="слайд" aria-label="Отзыв 4 из 4" aria-hidden="true">
+                <div class="review__card review__card--peach" data-watermark="English">
+                  <div class="review__top">
+                    <div class="review__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </div>
+                    <svg class="review__quote" width="46" height="38" viewBox="0 0 46 38" fill="none" aria-hidden="true">
+                      <path d="M0 38V22.8C0 9.6 6.4 2 19.2 0l2.1 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H20V38H0Zm26 0V22.8C26 9.6 32.4 2 45.2 0l.8 6.2c-6.7 2.1-10.1 5.8-10.1 11.1H46V38H26Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <blockquote><p>Наконец-то перестала бояться говорить. Атмосфера на уроках живая, а домашние задания короткие и по делу.</p></blockquote>
+                  <footer class="review__footer">
+                    <span class="review__avatar">ОВ</span>
+                    <span class="review__author"><strong>Ольга В.</strong><span>Английский язык</span></span>
+                  </footer>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider__bottom">
+            <div class="slider__dots" data-slider-dots></div>
+            <p class="slider__note">Листайте стрелками или выбирайте отзыв точками.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-panel__copy">
+            <p class="eyebrow eyebrow--light">Первый шаг — бесплатно</p>
+            <h2 id="cta-title">Попробуйте формат школы на <span class="serif-accent">бесплатном</span> уроке</h2>
+            <p>Познакомимся, определим уровень и подберём курс. Без оплаты и обязательств.</p>
+          </div>
+          <div class="cta-panel__actions">
+            <a class="btn btn--peach btn--large" href="booking.html">
+              <span>Записаться на бесплатный урок</span>
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <span class="cta-panel__note">Ответим и подберём удобное время</span>
+          </div>
+          <span class="cta-panel__decor" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="Языковой портал — на главную">
+            <img class="brand__mark" src="assets/img/logo-mark.png" alt="" width="146" height="98" loading="lazy">
+            <span class="brand__text">
+              <span class="brand__name">Языковой портал</span>
+              <span class="brand__tagline">школа иностранных языков</span>
+            </span>
+          </a>
+          <p class="footer__about">Школа иностранных языков для тех, кто хочет говорить свободно и чувствовать себя увереннее в путешествиях, работе и общении.</p>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__title">Контакты</h2>
+          <address class="footer__contacts">
+            <p><span>Адрес</span>125009, Москва,<br>ул. Тверская, д. 18, стр. 1,<br>офис 305</p>
+            <p><span>Телефон</span><a href="tel:+74951204567">+7 (495) 120-45-67</a></p>
+            <p><span>Email</span><a href="mailto:hello@yazportal.ru">hello@yazportal.ru</a></p>
+          </address>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__title">Навигация</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="courses.html">Курсы и стоимость</a></li>
+            <li><a href="index.html#reviews">Отзывы учеников</a></li>
+            <li><a href="booking.html">Бесплатный урок</a></li>
+            <li><a href="privacy.html">Персональные данные</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--cta">
+          <h2 class="footer__title">Начните сегодня</h2>
+          <p>Первый урок — бесплатно. Познакомимся и подберём удобный график.</p>
+          <a class="btn btn--peach btn--small" href="booking.html">Записаться</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 «Языковой портал». Все права защищены.</p>
+        <a href="privacy.html">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

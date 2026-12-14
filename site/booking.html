@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на бесплатный урок — Языковой портал</title>
+  <meta name="description" content="Запишитесь на бесплатный урок в школу «Языковой портал»: укажите ФИО, телефон, email и выберите язык. Менеджер свяжется с вами и подберёт удобный график.">
+  <meta name="theme-color" content="#faf7f0">
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/boot.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Языковой портал — на главную">
+        <img class="brand__mark" src="assets/img/logo-mark.png" alt="" width="146" height="98">
+        <span class="brand__text">
+          <span class="brand__name">Языковой портал</span>
+          <span class="brand__tagline">школа иностранных языков</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__box" aria-hidden="true"><span></span><span></span></span>
+        <span class="sr-only" data-nav-label>Открыть меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="courses.html">Курсы</a>
+        <a class="nav-link" href="index.html#reviews">Отзывы</a>
+        <a class="btn btn--primary btn--small nav-cta" href="booking.html" aria-current="page">
+          <span>Записаться на бесплатный урок</span>
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="booking-hero" aria-labelledby="booking-title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Запись на бесплатный урок</span>
+        </nav>
+
+        <div class="booking-hero__grid">
+          <div>
+            <p class="eyebrow">Бесплатный урок</p>
+            <h1 class="booking-hero__title" id="booking-title">Первый шаг к языку — <span class="serif-accent">знакомство</span>.</h1>
+            <p class="booking-hero__lead">
+              Оставьте заявку — менеджер позвонит, уточнит детали и подберёт удобный график.
+              На уроке познакомимся, определим уровень и ответим на вопросы. Без оплаты и обязательств.
+            </p>
+            <div class="booking-hero__chips" aria-label="Условия бесплатного урока">
+              <span class="booking-hero__chip">Онлайн из любой точки мира</span>
+              <span class="booking-hero__chip">Для взрослых</span>
+              <span class="booking-hero__chip">Без оплаты</span>
+            </div>
+          </div>
+
+          <div class="booking-hero__bubbles" aria-hidden="true">
+            <span class="booking-bubble booking-bubble--hello">Hello!</span>
+            <span class="booking-bubble booking-bubble--hola">¡Hola!</span>
+            <span class="booking-bubble booking-bubble--ciao">Ciao!</span>
+            <span class="booking-bubble booking-bubble--nihao">你好!</span>
+            <span class="booking-bubble booking-bubble--note">первый урок — бесплатно</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" aria-labelledby="booking-form-title">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="form-card" data-form-card>
+            <div class="form-card__head">
+              <p class="eyebrow">Заявка на урок</p>
+              <h2 id="booking-form-title">Записаться на бесплатный урок</h2>
+              <p>Все поля обязательны для заполнения. После отправки менеджер свяжется с вами, чтобы уточнить детали.</p>
+            </div>
+
+            <noscript>
+              <p class="form-alert">Для отправки заявки через сайт включите JavaScript. Вы также можете позвонить нам: <a href="tel:+74951204567">+7 (495) 120-45-67</a>.</p>
+            </noscript>
+
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="form-alert" data-form-summary role="alert" hidden></div>
+
+              <div class="field" data-field="fullName">
+                <label for="fullName">ФИО</label>
+                <div class="field__control">
+                  <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Иванова Анна Сергеевна" maxlength="120" required aria-describedby="fullName-hint fullName-error">
+                </div>
+                <p class="field-hint" id="fullName-hint">Только кириллица и пробелы, минимум два слова.</p>
+                <p class="field-error" id="fullName-error" data-error-for="fullName" aria-live="polite" hidden></p>
+              </div>
+
+              <div class="field-row">
+                <div class="field" data-field="phone">
+                  <label for="phone">Телефон</label>
+                  <div class="field__control">
+                    <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7(999)-123-45-67" maxlength="18" required aria-describedby="phone-hint phone-error">
+                  </div>
+                  <p class="field-hint" id="phone-hint">Формат: +7(XXX)-XXX-XX-XX.</p>
+                  <p class="field-error" id="phone-error" data-error-for="phone" aria-live="polite" hidden></p>
+                </div>
+
+                <div class="field" data-field="email">
+                  <label for="email">Email</label>
+                  <div class="field__control">
+                    <input type="email" id="email" name="email" inputmode="email" autocomplete="email" placeholder="anna@example.ru" maxlength="254" required aria-describedby="email-hint email-error">
+                  </div>
+                  <p class="field-hint" id="email-hint">На него пришлём подтверждение и детали урока.</p>
+                  <p class="field-error" id="email-error" data-error-for="email" aria-live="polite" hidden></p>
+                </div>
+              </div>
+
+              <div class="field" data-field="course">
+                <label for="course">Курс</label>
+                <div class="field__control">
+                  <select id="course" name="course" required aria-describedby="course-error">
+                    <option value="" selected disabled>Выберите язык</option>
+                    <option value="english">Английский язык</option>
+                    <option value="chinese">Китайский язык</option>
+                    <option value="italian">Итальянский язык</option>
+                    <option value="spanish">Испанский язык</option>
+                  </select>
+                  <svg class="field__select-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <p class="field-error" id="course-error" data-error-for="course" aria-live="polite" hidden></p>
+              </div>
+
+              <div class="field field--consent" data-field="consent">
+                <label class="checkbox" for="consent">
+                  <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+                  <span class="checkbox__box" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                      <path d="m5 12.5 4.4 4.3L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="checkbox__text">Я согласен(на) на <a href="privacy.html" target="_blank" rel="noopener">обработку персональных данных</a> и подтверждаю, что ознакомлен(а) с политикой.</span>
+                </label>
+                <p class="field-error" id="consent-error" data-error-for="consent" aria-live="polite" hidden></p>
+              </div>
+
+              <button class="btn btn--primary btn--large btn--wide" type="submit" data-submit-button>
+                <span data-submit-label>Записаться</span>
+                <span class="btn__spinner" data-submit-spinner hidden aria-hidden="true"></span>
+                <svg class="icon btn__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <p class="form-footnote">Отправляя форму, вы подтверждаете согласие на обработку персональных данных. Мы используем данные только для записи на бесплатный урок и связи по заявке.</p>
+            </form>
+          </div>
+
+          <div class="success-card" data-success-card tabindex="-1" role="region" aria-labelledby="success-title" hidden>
+            <div class="success-card__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+                <path d="m5 12.5 4.4 4.3L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <p class="eyebrow">Заявка принята</p>
+            <h2 id="success-title">Спасибо! Скоро свяжемся.</h2>
+            <p>Менеджер позвонит в течение рабочего дня, уточнит детали и предложит удобное время бесплатного урока.</p>
+            <p class="success-card__number">Номер заявки: <strong data-application-number>—</strong></p>
+            <div class="success-card__actions">
+              <a class="btn btn--primary" href="index.html">На главную</a>
+              <button class="btn btn--ghost" type="button" data-booking-restart>Отправить ещё одну заявку</button>
+            </div>
+          </div>
+
+          <aside class="booking-aside" aria-label="Дополнительная информация">
+            <section class="aside-card" aria-labelledby="next-steps-title">
+              <p class="aside-card__eyebrow">Что будет дальше</p>
+              <h2 id="next-steps-title">Три шага до первого урока</h2>
+              <ol class="aside-steps">
+                <li class="aside-step">
+                  <span class="aside-step__num">1</span>
+                  <div>
+                    <strong>Вы отправляете заявку</strong>
+                    <p>Указываете контакты и выбираете язык.</p>
+                  </div>
+                </li>
+                <li class="aside-step">
+                  <span class="aside-step__num">2</span>
+                  <div>
+                    <strong>Менеджер звонит</strong>
+                    <p>Уточняет детали и подбирает удобное время.</p>
+                  </div>
+                </li>
+                <li class="aside-step">
+                  <span class="aside-step__num">3</span>
+                  <div>
+                    <strong>Проходит бесплатный урок</strong>
+                    <p>Знакомимся, определяем уровень и обсуждаем план.</p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="aside-card aside-card--contact" aria-labelledby="aside-contact-title">
+              <p class="aside-card__eyebrow">Удобнее сказать голосом?</p>
+              <h2 id="aside-contact-title">Позвоните — ответим на вопросы</h2>
+              <p>Менеджер школы поможет выбрать язык и формат, а также расскажет об условиях тарифов.</p>
+              <div class="aside-card__links">
+                <a href="tel:+74951204567">+7 (495) 120-45-67</a>
+                <a href="mailto:hello@yazportal.ru">hello@yazportal.ru</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="Языковой портал — на главную">
+            <img class="brand__mark" src="assets/img/logo-mark.png" alt="" width="146" height="98" loading="lazy">
+            <span class="brand__text">
+              <span class="brand__name">Языковой портал</span>
+              <span class="brand__tagline">школа иностранных языков</span>
+            </span>
+          </a>
+          <p class="footer__about">Школа иностранных языков для тех, кто хочет говорить свободно и чувствовать себя увереннее в путешествиях, работе и общении.</p>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__title">Контакты</h2>
+          <address class="footer__contacts">
+            <p><span>Адрес</span>125009, Москва,<br>ул. Тверская, д. 18, стр. 1,<br>офис 305</p>
+            <p><span>Телефон</span><a href="tel:+74951204567">+7 (495) 120-45-67</a></p>
+            <p><span>Email</span><a href="mailto:hello@yazportal.ru">hello@yazportal.ru</a></p>
+          </address>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__title">Навигация</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="courses.html">Курсы и стоимость</a></li>
+            <li><a href="index.html#reviews">Отзывы учеников</a></li>
+            <li><a href="booking.html">Бесплатный урок</a></li>
+            <li><a href="privacy.html">Персональные данные</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--cta">
+          <h2 class="footer__title">Начните сегодня</h2>
+          <p>Первый урок — бесплатно. Познакомимся и подберём удобный график.</p>
+          <a class="btn btn--peach btn--small" href="booking.html">Записаться</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 «Языковой портал». Все права защищены.</p>
+        <a href="privacy.html">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/booking.js"></script>
+</body>
+</html>
